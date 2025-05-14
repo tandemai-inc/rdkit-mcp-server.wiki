@@ -26,3 +26,24 @@ This page serves as a storage for interesting prompts along with the expected ou
 | Convert the SMILES `CCO` into a molblock | Molblock string output |
 | Sanitize this molecule and report any issues: `C1=CC=CC=C1C(=O)([O-])` | Report issues |
 | Generate 3D coordinates for this molecule: `CC1=CC=CC=C1` | 3D conformer with coordinates |
+
+# Basic Medchem Prompts
+
+| Prompt | Expected Output |
+|--------|-----------------|
+| Which of these molecules violates Lipinski's Rule of Five? `CCO`, `CC(C)CC1=CC=CC=C1` | Only `CC(C)CC1=CC=CC=C1` violates (high logP) |
+| Estimate which of these SMILES has the highest metabolic liability: `CCOC`, `CCN(CC)CC` | `CCN(CC)CC` likely higher due to basic amine |
+| Which molecule has the highest potential for HERG liability: `CCCN(CC)CC`, `CCOC(=O)C` | `CCCN(CC)CC` |
+| Find the compound with the best balance of logP and TPSA: `CCN(CC)CC`, `COC1=CC=CC=C1C(=O)O` | `COC1=CC=CC=C1C(=O)O` (moderate TPSA, moderate logP) |
+| Do any of these molecules look like PAINS? `c1ccccc1O`, `c1ccccc1N=Nc2ccccc2` | `c1ccccc1N=Nc2ccccc2` matches azo PAINS motif |
+| Highlight the potential sites of phase I metabolism for this molecule: `COCCN(C)C` | Likely: benzylic positions, N-demethylation site |
+| Show me all the basic nitrogens in this compound: `CCCN(CC)CC` | Both tertiary amines are basic |
+| Are any of these SMILES esters or amides that could be rapidly hydrolyzed? `CCOC(=O)C`, `CCC(=O)NC1=CC=CC=C1` | Both are hydrolyzable (ester and amide) |
+| Find the common scaffold among these three SMILES: `CC1=CC=CC=C1`, `CCC1=CC=CC=C1`, `COC1=CC=CC=C1` | Benzene ring scaffold |
+| Find matched molecular pairs in this list of SMILES: `CCC(=O)NC1=CC=CC=C1`, `CCC(=O)NC1=CC=C(Cl)C=C1` | One MMP: H→Cl at para-position |
+| Plot logP vs. molecular weight for this list of molecules: `CCO`, `CCCN(CC)CC`, `CC(C)C1=CC=CC=C1` | Scatter plot with 3 points |
+| Sort these SMILES by increasing polar surface area: `CCO`, `CNC(=O)C`, `CCCN(CC)CC` | `CCCN(CC)CC` < `CCO` < `CNC(=O)C` |
+| Which molecules are rule-of-five compliant and also have < 3 rotatable bonds? `CCO`, `CCCN(CC)CC`, `COC1=CC=CC=C1` | `CCO`, `COC1=CC=CC=C1` |
+| Flag any molecules that are likely to be CNS-penetrant: `CCN(CC)CC`, `CC(=O)NC1=CC=CC=C1` | `CCN(CC)CC` (low TPSA, moderate logP) |
+| Find molecules with low synthetic accessibility scores: `CCO`, `CC(C)C1=CC=CC=C1F` | `CCO` (small, no rings) |
+| Suggest which of these molecules might form covalent bonds with cysteine residues: `CC(=O)Cl`, `CC(C)C` | `CC(=O)Cl` (electrophilic) |
