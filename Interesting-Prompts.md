@@ -10,7 +10,7 @@ This page serves as a storage for interesting prompts along with the expected ou
 | What is the logP of this molecule: `CCN(CC)CCOC1=CC=CC=C1Cl` | 3.49 |
 | Compute the number of hydrogen bond donors and acceptors for this molecule: `COc1ccc(CO)cc1` | Donors: 1, Acceptors: 2 |
 | Find the Tanimoto similarity between these two molecules: `CC(=O)OC1=CC=CC=C1C(=O)O` and `CCC(=O)O` | 0.42 |
-| Which of these is more similar to this reference molecule (`CCN(CC)CC`): `CCCN(CC)CC` or `CCOC(C)C` | CCCN(CC)CC |
+| Which of these is more similar to this reference molecule (`CC(=O)OC1=CC=CC=C1C(=O)O`): `CC(OC1C(C(O)=O)=CC(C)=CC=1)=O` or `CCOC(C)C` or `C1C=CC=CC=1` | CC(OC1C(C(O)=O)=CC(C)=CC=1)=O |
 | Does this molecule contain a carboxylic acid group? `C1=CC=C(C=C1)C(=O)O` | Yes |
 | Find all molecules in this list that contain a pyridine ring: `C1=CC=CN=C1`, `C1=CC=CC=C1`, `CC(C)C1=CN=CC=C1` | Matches: C1=CC=CN=C1, CC(C)C1=CN=CC=C1 |
 | Highlight the amide substructure in this compound: `CC(=O)NC1=CC=CC=C1` | SVG with highlight |
