@@ -39,7 +39,7 @@ This page serves as a storage for interesting prompts along with the expected ou
 | Highlight the potential sites of phase I metabolism for this molecule: `COCCN(C)C` | Likely: benzylic positions, N-demethylation site |
 | Show me all the basic nitrogens in this compound: `CCCN(CC)CC` | Both tertiary amines are basic |
 | Are any of these SMILES esters or amides that could be rapidly hydrolyzed? `CCOC(=O)C`, `CCC(=O)NC1=CC=CC=C1` | Both are hydrolyzable (ester and amide) |
-| Find the common scaffold among these three SMILES: `CC1=CC=CC=C1`, `CCC1=CC=CC=C1`, `COC1=CC=CC=C1` | Benzene ring scaffold |
+| Find the common scaffold among these three SMILES and highlight it: `CC1=CC=CC=C1`, `CCC1=CC=CC=C1`, `COC1=CC=CC=C1` | Benzene ring scaffold |
 | Find matched molecular pairs in this list of SMILES: `CCC(=O)NC1=CC=CC=C1`, `CCC(=O)NC1=CC=C(Cl)C=C1` | One MMP: H→Cl at para-position |
 | Plot logP vs. molecular weight for this list of molecules: `CCO`, `CCCN(CC)CC`, `CC(C)C1=CC=CC=C1` | Scatter plot with 3 points |
 | Sort these SMILES by increasing polar surface area: `CCO`, `CNC(=O)C`, `CCCN(CC)CC` | `CCCN(CC)CC` < `CCO` < `CNC(=O)C` |
