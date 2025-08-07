@@ -47,3 +47,4 @@ This page serves as a storage for interesting prompts along with the expected ou
 | Flag any molecules that are likely to be CNS-penetrant: `CCN(CC)CC`, `CC(=O)NC1=CC=CC=C1` | `CCN(CC)CC` (low TPSA, moderate logP) |
 | Find molecules with low synthetic accessibility scores: `CCO`, `CC(C)C1=CC=CC=C1F` | `CCO` (small, no rings) |
 | Suggest which of these molecules might form covalent bonds with cysteine residues: `CC(=O)Cl`, `CC(C)C` | `CC(=O)Cl` (electrophilic) |
+| Return the set of Murcko Scaffolds from this list of SMILES ["Cc1cc(Oc2nccc(CCCC)c2)ccc1", "c1c2ccccc2ccc1", "Cc1cc(Oc2nccc(CCC)c2)ccc1", "Cc1ccccc1", "c1c2cc(CC)ccc2ccc1", "Cc1c2ccccc2ccc1"]. Then Generate a grid of images where the first column is the scaffold, and each row contains smiles with that scaffold
